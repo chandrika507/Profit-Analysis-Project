@@ -55,6 +55,3 @@ This project demonstrates how Python can be used to analyze business financial d
 
 **10. Author**
 Kothamasu Lakshmi Chandrika
-
-**Domain:** Data Analytics  
-**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn
